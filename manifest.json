@@ -1,0 +1,15 @@
+{
+  "name": "Al Makkah Autos",
+  "short_name": "Makkah Autos",
+  "start_url": "/al-makkah-autos/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b7a43",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/744/744465.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
